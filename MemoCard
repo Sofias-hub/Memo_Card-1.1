@@ -8,7 +8,6 @@ from random import shuffle, randint
 
 class Question():
     def __init__(self, question, right_answer, wrong1, wrong2, wrong3):
-        # все строки надо задать при создании объекта, они запоминаются в свойства
         self.question = question
         self.right_answer = right_answer
         self.wrong1 = wrong1
